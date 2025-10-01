@@ -1,0 +1,49 @@
+{
+  "term": "Spring",
+  "year": "2006",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Health and Medicine",
+      "Health and Exercise Science"
+    ],
+    [
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ]
+  ],
+  "legacy_uid": "0efe7b67-68d5-5df7-736d-0948bf28b0e1",
+  "instructors": {
+    "content": [
+      "26310a50-dac9-25c3-8b01-2bf093b600f4"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "c6ca61c4-d021-7b82-91e3-8502b3c93e72",
+    "website": "pe-720-weight-training-spring-2006"
+  },
+  "course_title": "Weight Training",
+  "hide_download": true,
+  "course_description": "This 12 session course is designed for the beginning or novice weight lifter, or for those who have experience lifting but lack proper instruction. We will provide an understanding of the biomechanics involved, muscles used for a given exercise, and program development.\n",
+  "department_numbers": [
+    "PE"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "PE.720",
+  "course_image_thumbnail": {
+    "content": "b7b00677-8b91-4d3b-7536-9a2b4a54cf8f",
+    "website": "pe-720-weight-training-spring-2006"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Demonstration Videos",
+    "Lecture Notes"
+  ],
+  "site_uid": "84dc1c6b-19e8-45d0-8315-069ebc0bcb61",
+  "site_short_id": "pe.720-spring-2006",
+  "site_url_path": "courses/pe-720-weight-training-spring-2006",
+  "title": "Course Metadata"
+}
